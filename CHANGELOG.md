@@ -1,3 +1,11 @@
+## [1.0.2](https://github.com/unibo-spe/docker-images/compare/1.0.1...1.0.2) (2026-12-28)
+
+### Dependency updates
+
+* **core-deps:** update alpine docker tag to v3.25.1 ([#8](https://github.com/unibo-spe/docker-images/issues/8)) ([2b19541](https://github.com/unibo-spe/docker-images/commit/2b19541568e0be77e9519d134617e2ab953f6449))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.160 ([#6](https://github.com/unibo-spe/docker-images/issues/6)) ([26dc711](https://github.com/unibo-spe/docker-images/commit/26dc711baf65334df8ce22634cc7641b5445199b))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.168 ([#7](https://github.com/unibo-spe/docker-images/issues/7)) ([a873fe2](https://github.com/unibo-spe/docker-images/commit/a873fe2619dfefe234c0a77d62e25ca1ab89adf0))
+
 ## [1.0.1](https://github.com/unibo-spe/docker-images/compare/1.0.0...1.0.1) (2026-11-19)
 
 ### Dependency updates
